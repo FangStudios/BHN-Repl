@@ -1,0 +1,54 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f9ff;
+  color: #222;
+}
+
+.centered {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.rules {
+  list-style: disc;
+  text-align: left;
+  display: inline-block; /* keeps UL left-justified but centered as block */
+  margin-bottom: 20px;
+}
+
+.divider {
+  width: 250px; /* visually about 50% wider than button row */
+  margin: 20px auto;
+}
+
+.button-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.choice-btn {
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+#results-box {
+  border: 1px solid #555;
+  background-color: #e3ecf8; /* subtle background color */
+  padding: 20px;
+  display: inline-block;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+#win-counter {
+  margin-top: 10px;
+  font-size: 1rem;
+  font-weight: bold;
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Author metatag -->
+  <meta name="author" content="[Your Name]">
+  <title>CA9 - Basic In/Out Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Initial page display -->
+  <section id="initial-screen" class="centered">
+    <h2>Bear, Hunter, Ninja</h2>
+    <ul class="rules">
+      <li>Bear eats Ninja</li>
+      <li>Ninja defeats Hunter</li>
+      <li>Hunter shoots Bear</li>
+    </ul>
+    <hr class="divider" />
+    <div class="button-row">
+      <button class="choice-btn" data-choice="Bear">Bear</button>
+      <button class="choice-btn" data-choice="Hunter">Hunter</button>
+      <button class="choice-btn" data-choice="Ninja">Ninja</button>
+    </div>
+    <hr class="divider" />
+  </section>
+
+  <!-- Results screen -->
+  <section id="results-screen" class="centered hidden">
+    <div id="results-box">
+      <p id="result-text"></p>
+    </div>
+    <p id="win-counter"></p>
+    <button id="play-again-btn">Play Again</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
